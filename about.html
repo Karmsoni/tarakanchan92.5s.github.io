@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Tarakanchan92.5</title>
+    <link rel="stylesheet" href="about.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-links">
+                <a href="home.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link active">About</a>
+                <a href="collection.html" class="nav-link">collection</a>
+                <a href="stores.html" class="nav-link">Stores</a>
+            </div>
+            <div class="nav-actions">
+                <a href="#connect" class="nav-link">Connect</a>
+                <a href="#signin" class="nav-link nav-signin">Sign In</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="about-main">
+        <!-- Hero Section -->
+        <section class="about-hero">
+            <div class="hero-overlay">
+                <h1 class="page-title">ABOUT US</h1>
+                <div class="title-divider"></div>
+                <p class="hero-subtitle">Crafting Elegance Since 1992</p>
+            </div>
+        </section>
+
+        <!-- Story Section -->
+        <section class="story-section">
+            <div class="container">
+                <div class="story-content">
+                    <div class="story-text">
+                        <h2 class="section-title">Our Story</h2>
+                        <div class="section-divider"></div>
+                        <p class="story-paragraph">
+                            Founded with a passion for timeless elegance, Tarakanchan92.5 has been at the forefront of luxury jewelry design for over three decades. Our commitment to excellence and craftsmanship has made us a trusted name in the world of fine jewelry.
+                        </p>
+                        <p class="story-paragraph">
+                            Every piece we create tells a story of dedication, artistry, and the pursuit of perfection. We believe that jewelry is not just an accessory, but an expression of individuality and a celebration of life's most precious moments.
+                        </p>
+                        <p class="story-paragraph">
+                            Our master craftsmen combine traditional techniques with contemporary design, ensuring that each creation is both timeless and modern, elegant and bold.
+                        </p>
+                    </div>
+                    <div class="story-image">
+                        <img src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?w=800&q=80" alt="Jewelry craftsmanship">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Values Section with Slider -->
+        <section class="values-section">
+            <div class="container">
+                <h2 class="section-title centered">Our Values</h2>
+                <div class="section-divider centered"></div>
+                
+                <div class="slider-container">
+                    <button class="slider-btn slider-prev" onclick="moveSlide(-1)">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="15 18 9 12 15 6"></polyline>
+                        </svg>
+                    </button>
+
+                    <div class="slider-wrapper">
+                        <div class="slider-track" id="sliderTrack">
+                            <div class="value-card">
+                                <div class="value-icon">
+                                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                        <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"></path>
+                                    </svg>
+                                </div>
+                                <h3 class="value-title">Quality Excellence</h3>
+                                <p class="value-description">We source only the finest materials and employ master craftsmen to ensure every piece meets our exacting standards of excellence.</p>
+                            </div>
+
+                            <div class="value-card">
+                                <div class="value-icon">
+                                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <path d="M12 6v6l4 2"></path>
+                                    </svg>
+                                </div>
+                                <h3 class="value-title">Timeless Design</h3>
+                                <p class="value-description">Our designs blend classic elegance with modern aesthetics, creating pieces that remain beautiful across generations.</p>
+                            </div>
+
+                            <div class="value-card">
+                                <div class="value-icon">
+                                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                                    </svg>
+                                </div>
+                                <h3 class="value-title">Customer Care</h3>
+                                <p class="value-description">Your satisfaction is our priority. We provide personalized service and lifelong support for every piece you purchase.</p>
+                            </div>
+
+                            <div class="value-card">
+                                <div class="value-icon">
+                                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                                    </svg>
+                                </div>
+                                <h3 class="value-title">Ethical Sourcing</h3>
+                                <p class="value-description">We are committed to responsible sourcing practices, ensuring our materials are ethically obtained and sustainably produced.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="slider-btn slider-next" onclick="moveSlide(1)">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="slider-dots" id="sliderDots"></div>
+            </div>
+        </section>
+
+        <!-- Team Section -->
+        <section class="team-section">
+            <div class="container">
+                <h2 class="section-title centered">Master Craftsmen</h2>
+                <div class="section-divider centered"></div>
+                
+                <div class="team-grid">
+                    <div class="team-member">
+                        <div class="member-image">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80" alt="Team member">
+                        </div>
+                        <h3 class="member-name">Rajesh Kumar</h3>
+                        <p class="member-role">Lead Designer</p>
+                    </div>
+
+                    <div class="team-member">
+                        <div class="member-image">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=600&q=80" alt="Team member">
+                        </div>
+                        <h3 class="member-name">Priya Sharma</h3>
+                        <p class="member-role">Master Jeweler</p>
+                    </div>
+
+                    <div class="team-member">
+                        <div class="member-image">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=600&q=80" alt="Team member">
+                        </div>
+                        <h3 class="member-name">Arjun Mehta</h3>
+                        <p class="member-role">Quality Director</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <div class="cta-content">
+                <h2 class="cta-title">Experience the Elegance</h2>
+                <p class="cta-text">Visit our stores or explore our collection online</p>
+                <button class="cta-button">
+                    <span>Explore Collection</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        let currentSlide = 0;
+        const slidesToShow = window.innerWidth <= 768 ? 1 : 3;
+        const track = document.getElementById('sliderTrack');
+        const cards = document.querySelectorAll('.value-card');
+        const totalSlides = Math.ceil(cards.length / slidesToShow);
+
+        function createDots() {
+            const dotsContainer = document.getElementById('sliderDots');
+            for (let i = 0; i < totalSlides; i++) {
+                const dot = document.createElement('span');
+                dot.className = 'dot';
+                if (i === 0) dot.classList.add('active');
+                dot.onclick = () => goToSlide(i);
+                dotsContainer.appendChild(dot);
+            }
+        }
+
+        function updateDots() {
+            const dots = document.querySelectorAll('.dot');
+            dots.forEach((dot, index) => {
+                dot.classList.toggle('active', index === currentSlide);
+            });
+        }
+
+        function moveSlide(direction) {
+            currentSlide += direction;
+            if (currentSlide < 0) currentSlide = totalSlides - 1;
+            if (currentSlide >= totalSlides) currentSlide = 0;
+            updateSlider();
+        }
+
+        function goToSlide(index) {
+            currentSlide = index;
+            updateSlider();
+        }
+
+        function updateSlider() {
+            const slideWidth = 100 / slidesToShow;
+            const offset = -currentSlide * 100;
+            track.style.transform = `translateX(${offset}%)`;
+            updateDots();
+        }
+
+        createDots();
+
+        window.addEventListener('resize', () => {
+            location.reload();
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stores - Tarakanchan92.5</title>
+    <link rel="stylesheet" href="stores.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="collection.html" class="nav-link">Collection</a>
+                <a href="stores.html" class="nav-link active">Stores</a>
+            </div>
+            <div class="nav-actions">
+                <a href="#connect" class="nav-link">Connect</a>
+                <a href="#signin" class="nav-link nav-signin">Sign In</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="stores-main">
+        <!-- Hero Section -->
+        <section class="stores-hero">
+            <div class="hero-overlay">
+                <h1 class="page-title">OUR STORES</h1>
+                <div class="title-divider"></div>
+                <p class="hero-subtitle">Find Us Near You</p>
+            </div>
+        </section>
+
+        <!-- Featured Stores Slider -->
+        <section class="featured-section">
+            <div class="container">
+                <h2 class="section-title centered">Featured Stores</h2>
+                <div class="section-divider centered"></div>
+                
+                <div class="featured-slider">
+                    <button class="slider-btn slider-prev" onclick="moveFeatured(-1)">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="15 18 9 12 15 6"></polyline>
+                        </svg>
+                    </button>
+
+                    <div class="featured-wrapper">
+                        <div class="featured-track" id="featuredTrack">
+                            <div class="featured-item">
+                                <div class="featured-image">
+                                    <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&q=80" alt="Mumbai Store">
+                                    <div class="featured-overlay">
+                                        <button class="view-btn">Visit Store</button>
+                                    </div>
+                                </div>
+                                <h3 class="featured-title">Mumbai Flagship</h3>
+                                <p class="featured-desc">Premium location in the heart of the city</p>
+                            </div>
+
+                            <div class="featured-item">
+                                <div class="featured-image">
+                                    <img src="https://images.unsplash.com/photo-1582407947304-fd86f028f716?w=800&q=80" alt="Delhi Store">
+                                    <div class="featured-overlay">
+                                        <button class="view-btn">Visit Store</button>
+                                    </div>
+                                </div>
+                                <h3 class="featured-title">Delhi Boutique</h3>
+                                <p class="featured-desc">Elegant space in Connaught Place</p>
+                            </div>
+
+                            <div class="featured-item">
+                                <div class="featured-image">
+                                    <img src="https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?w=800&q=80" alt="Bangalore Store">
+                                    <div class="featured-overlay">
+                                        <button class="view-btn">Visit Store</button>
+                                    </div>
+                                </div>
+                                <h3 class="featured-title">Bangalore Galleria</h3>
+                                <p class="featured-desc">Modern design in MG Road</p>
+                            </div>
+
+                            <div class="featured-item">
+                                <div class="featured-image">
+                                    <img src="https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?w=800&q=80" alt="Chennai Store">
+                                    <div class="featured-overlay">
+                                        <button class="view-btn">Visit Store</button>
+                                    </div>
+                                </div>
+                                <h3 class="featured-title">Chennai Heritage</h3>
+                                <p class="featured-desc">Classic ambiance in T. Nagar</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="slider-btn slider-next" onclick="moveFeatured(1)">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="slider-dots" id="featuredDots"></div>
+            </div>
+        </section>
+
+        <!-- Location Filter -->
+        <section class="filter-section">
+            <div class="container">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" onclick="filterStores('all')">All</button>
+                    <button class="filter-btn" onclick="filterStores('mumbai')">Mumbai</button>
+                    <button class="filter-btn" onclick="filterStores('delhi')">Delhi</button>
+                    <button class="filter-btn" onclick="filterStores('bangalore')">Bangalore</button>
+                    <button class="filter-btn" onclick="filterStores('chennai')">Chennai</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stores Grid -->
+        <section class="stores-section">
+            <div class="container">
+                <div class="stores-grid" id="storesGrid">
+                    <div class="store-card" data-location="mumbai">
+                        <div class="store-image">
+                            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=600&q=80" alt="Mumbai Store">
+                            <div class="store-badge">Flagship</div>
+                        </div>
+                        <div class="store-info">
+                            <h3 class="store-name">Mumbai Flagship Store</h3>
+                            <p class="store-address">123 Bandra West, Mumbai, Maharashtra 400050</p>
+                            <p class="store-hours">Mon-Sat: 10AM-9PM | Sun: 11AM-7PM</p>
+                            <button class="visit-btn">Get Directions</button>
+                        </div>
+                    </div>
+
+                    <div class="store-card" data-location="delhi">
+                        <div class="store-image">
+                            <img src="https://images.unsplash.com/photo-1582407947304-fd86f028f716?w=600&q=80" alt="Delhi Store">
+                            <div class="store-badge bestseller">Bestseller</div>
+                        </div>
+                        <div class="store-info">
+                            <h3 class="store-name">Delhi Boutique</h3>
+                            <p class="store-address">456 Connaught Place, New Delhi 110001</p>
+                            <p class="store-hours">Mon-Sat: 10AM-9PM | Sun: 11AM-7PM</p>
+                            <button class="visit-btn">Get Directions</button>
+                        </div>
+                    </div>
+
+                    <div class="store-card" data-location="bangalore">
+                        <div class="store-image">
+                            <img src="https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?w=600&q=80" alt="Bangalore Store">
+                        </div>
+                        <div class="store-info">
+                            <h3 class="store-name">Bangalore Galleria</h3>
+                            <p class="store-address">789 MG Road, Bangalore, Karnataka 560001</p>
+                            <p class="store-hours">Mon-Sat: 10AM-9PM | Sun: 11AM-7PM</p>
+                            <button class="visit-btn">Get Directions</button>
+                        </div>
+                    </div>
+
+                    <div class="store-card" data-location="chennai">
+                        <div class="store-image">
+                            <img src="https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?w=600&q=80" alt="Chennai Store">
+                            <div class="store-badge">New</div>
+                        </div>
+                        <div class="store-info">
+                            <h3 class="store-name">Chennai Heritage Store</h3>
+                            <p class="store-address">101 T. Nagar, Chennai, Tamil Nadu 600017</p>
+                            <p class="store-hours">Mon-Sat: 10AM-9PM | Sun: 11AM-7PM</p>
+                            <button class="visit-btn">Get Directions</button>
+                        </div>
+                    </div>
+
+                    <div class="store-card" data-location="mumbai">
+                        <div class="store-image">
+                            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=600&q=80" alt="Mumbai South Store">
+                        </div>
+                        <div class="store-info">
+                            <h3 class="store-name">Mumbai South</h3>
+                            <p class="store-address">202 Juhu, Mumbai, Maharashtra 400049</p>
+                            <p class="store-hours">Mon-Sat: 10AM-9PM | Sun: 11AM-7PM</p>
+                            <button class="visit-btn">Get Directions</button>
+                        </div>
+                    </div>
+
+                    <div class="store-card" data-location="delhi">
+                        <div class="store-image">
+                            <img src="https://images.unsplash.com/photo-1582407947304-fd86f028f716?w=600&q=80" alt="Delhi NCR Store">
+                            <div class="store-badge bestseller">Bestseller</div>
+                        </div>
+                        <div class="store-info">
+                            <h3 class="store-name">Delhi NCR</h3>
+                            <p class="store-address">303 Gurgaon, Haryana 122001</p>
+                            <p class="store-hours">Mon-Sat: 10AM-9PM | Sun: 11AM-7PM</p>
+                            <button class="visit-btn">Get Directions</button>
+                        </div>
+                    </div>
+
+                    <div class="store-card" data-location="bangalore">
+                        <div class="store-image">
+                            <img src="https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?w=600&q=80" alt="Bangalore East Store">
+                        </div>
+                        <div class="store-info">
+                            <h3 class="store-name">Bangalore East</h3>
+                            <p class="store-address">404 Koramangala, Bangalore, Karnataka 560034</p>
+                            <p class="store-hours">Mon-Sat: 10AM-9PM | Sun: 11AM-7PM</p>
+                            <button class="visit-btn">Get Directions</button>
+                        </div>
+                    </div>
+
+                    <div class="store-card" data-location="chennai">
+                        <div class="store-image">
+                            <img src="https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?w=600&q=80" alt="Chennai Marina Store">
+                            <div class="store-badge">New</div>
+                        </div>
+                        <div class="store-info">
+                            <h3 class="store-name">Chennai Marina</h3>
+                            <p class="store-address">505 Marina Beach Road, Chennai, Tamil Nadu 600001</p>
+                            <p class="store-hours">Mon-Sat: 10AM-9PM | Sun: 11AM-7PM</p>
+                            <button class="visit-btn">Get Directions</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="newsletter-section">
+            <div class="container">
+                <h2 class="newsletter-title">Stay Updated</h2>
+                <p class="newsletter-text">Subscribe to receive exclusive offers and new store updates</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" class="newsletter-input" required>
+                    <button type="submit" class="newsletter-btn">Subscribe</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        // Featured Slider
+        let currentFeatured = 0;
+        const featuredTrack = document.getElementById('featuredTrack');
+        const featuredItems = document.querySelectorAll('.featured-item');
+        const itemsToShow = window.innerWidth <= 768 ? 1 : window.innerWidth <= 1024 ? 2 : 3;
+        const totalFeatured = Math.ceil(featuredItems.length / itemsToShow);
+
+        function createFeaturedDots() {
+            const dotsContainer = document.getElementById('featuredDots');
+            for (let i = 0; i < totalFeatured; i++) {
+                const dot = document.createElement('span');
+                dot.className = 'dot';
+                if (i === 0) dot.classList.add('active');
+                dot.onclick = () => goToFeatured(i);
+                dotsContainer.appendChild(dot);
+            }
+        }
+
+        function updateFeaturedDots() {
+            const dots = document.querySelectorAll('#featuredDots .dot');
+            dots.forEach((dot, index) => {
+                dot.classList.toggle('active', index === currentFeatured);
+            });
+        }
+
+        function moveFeatured(direction) {
+            currentFeatured += direction;
+            if (currentFeatured < 0) currentFeatured = totalFeatured - 1;
+            if (currentFeatured >= totalFeatured) currentFeatured = 0;
+            updateFeaturedSlider();
+        }
+
+        function goToFeatured(index) {
+            currentFeatured = index;
+            updateFeaturedSlider();
+        }
+
+        function updateFeaturedSlider() {
+            const offset = -currentFeatured * 100;
+            featuredTrack.style.transform = `translateX(${offset}%)`;
+            updateFeaturedDots();
+        }
+
+        createFeaturedDots();
+
+        // Store Filter
+        function filterStores(location) {
+            const buttons = document.querySelectorAll('.filter-btn');
+            const stores = document.querySelectorAll('.store-card');
+
+            buttons.forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+
+            stores.forEach(store => {
+                if (location === 'all' || store.dataset.location === location) {
+                    store.style.display = 'block';
+                    setTimeout(() => store.style.opacity = '1', 10);
+                } else {
+                    store.style.opacity = '0';
+                    setTimeout(() => store.style.display = 'none', 300);
+                }
+            });
+        }
+
+        // Newsletter Form
+        document.querySelector('.newsletter-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for subscribing!');
+            this.reset();
+        });
+    </script>
+</body>
+</html>

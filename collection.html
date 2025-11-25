@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collection - Tarakanchan92.5</title>
+    <link rel="stylesheet" href="collection.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="collection.html" class="nav-link active">Collection</a>
+                <a href="#stores" class="nav-link">Stores</a>
+            </div>
+            <div class="nav-actions">
+                <a href="#connect" class="nav-link">Connect</a>
+                <a href="#signin" class="nav-link nav-signin">Sign In</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="collection-main">
+        <!-- Hero Section -->
+        <section class="collection-hero">
+            <div class="hero-overlay">
+                <h1 class="page-title">OUR COLLECTION</h1>
+                <div class="title-divider"></div>
+                <p class="hero-subtitle">Timeless Pieces for Every Occasion</p>
+            </div>
+        </section>
+
+        <!-- Featured Collection Slider -->
+        <section class="featured-section">
+            <div class="container">
+                <h2 class="section-title centered">Featured Collections</h2>
+                <div class="section-divider centered"></div>
+                
+                <div class="featured-slider">
+                    <button class="slider-btn slider-prev" onclick="moveFeatured(-1)">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="15 18 9 12 15 6"></polyline>
+                        </svg>
+                    </button>
+
+                    <div class="featured-wrapper">
+                        <div class="featured-track" id="featuredTrack">
+                            <div class="featured-item">
+                                <div class="featured-image">
+                                    <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=800&q=80" alt="Necklace Collection">
+                                    <div class="featured-overlay">
+                                        <button class="view-btn">View Collection</button>
+                                    </div>
+                                </div>
+                                <h3 class="featured-title">Elegant Necklaces</h3>
+                                <p class="featured-desc">Exquisite designs that grace your neckline</p>
+                            </div>
+
+                            <div class="featured-item">
+                                <div class="featured-image">
+                                    <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=800&q=80" alt="Bracelet Collection">
+                                    <div class="featured-overlay">
+                                        <button class="view-btn">View Collection</button>
+                                    </div>
+                                </div>
+                                <h3 class="featured-title">Designer Bracelets</h3>
+                                <p class="featured-desc">Sophisticated wrist adornments</p>
+                            </div>
+
+                            <div class="featured-item">
+                                <div class="featured-image">
+                                    <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=800&q=80" alt="Earring Collection">
+                                    <div class="featured-overlay">
+                                        <button class="view-btn">View Collection</button>
+                                    </div>
+                                </div>
+                                <h3 class="featured-title">Statement Earrings</h3>
+                                <p class="featured-desc">Bold and beautiful ear jewelry</p>
+                            </div>
+
+                            <div class="featured-item">
+                                <div class="featured-image">
+                                    <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=800&q=80" alt="Ring Collection">
+                                    <div class="featured-overlay">
+                                        <button class="view-btn">View Collection</button>
+                                    </div>
+                                </div>
+                                <h3 class="featured-title">Luxury Rings</h3>
+                                <p class="featured-desc">Symbols of eternal elegance</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="slider-btn slider-next" onclick="moveFeatured(1)">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="slider-dots" id="featuredDots"></div>
+            </div>
+        </section>
+
+        <!-- Category Filter -->
+        <section class="filter-section">
+            <div class="container">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" onclick="filterProducts('all')">All</button>
+                    <button class="filter-btn" onclick="filterProducts('necklaces')">Necklaces</button>
+                    <button class="filter-btn" onclick="filterProducts('rings')">Rings</button>
+                    <button class="filter-btn" onclick="filterProducts('bracelets')">Bracelets</button>
+                    <button class="filter-btn" onclick="filterProducts('earrings')">Earrings</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Grid -->
+        <section class="products-section">
+            <div class="container">
+                <div class="products-grid" id="productsGrid">
+                    <div class="product-card" data-category="necklaces">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=600&q=80" alt="Gold Necklace">
+                            <div class="product-badge">New</div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Golden Chain Necklace</h3>
+                            <p class="product-price">₹45,000</p>
+                            <button class="add-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="rings">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=600&q=80" alt="Diamond Ring">
+                            <div class="product-badge bestseller">Bestseller</div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Diamond Solitaire Ring</h3>
+                            <p class="product-price">₹85,000</p>
+                            <button class="add-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="earrings">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=600&q=80" alt="Gold Earrings">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Classic Hoop Earrings</h3>
+                            <p class="product-price">₹32,000</p>
+                            <button class="add-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="bracelets">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=600&q=80" alt="Gold Bracelet">
+                            <div class="product-badge">New</div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Elegant Gold Bracelet</h3>
+                            <p class="product-price">₹38,000</p>
+                            <button class="add-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="necklaces">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=600&q=80" alt="Pearl Necklace">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Pearl Strand Necklace</h3>
+                            <p class="product-price">₹52,000</p>
+                            <button class="add-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="rings">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=600&q=80" alt="Wedding Ring">
+                            <div class="product-badge bestseller">Bestseller</div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Wedding Band Set</h3>
+                            <p class="product-price">₹95,000</p>
+                            <button class="add-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="earrings">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?w=600&q=80" alt="Stud Earrings">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Diamond Stud Earrings</h3>
+                            <p class="product-price">₹68,000</p>
+                            <button class="add-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="bracelets">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?w=600&q=80" alt="Tennis Bracelet">
+                            <div class="product-badge">New</div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Tennis Bracelet</h3>
+                            <p class="product-price">₹72,000</p>
+                            <button class="add-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="newsletter-section">
+            <div class="container">
+                <h2 class="newsletter-title">Stay Updated</h2>
+                <p class="newsletter-text">Subscribe to receive exclusive offers and new collection updates</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" class="newsletter-input" required>
+                    <button type="submit" class="newsletter-btn">Subscribe</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        // Featured Slider
+        let currentFeatured = 0;
+        const featuredTrack = document.getElementById('featuredTrack');
+        const featuredItems = document.querySelectorAll('.featured-item');
+        const itemsToShow = window.innerWidth <= 768 ? 1 : window.innerWidth <= 1024 ? 2 : 3;
+        const totalFeatured = Math.ceil(featuredItems.length / itemsToShow);
+
+        function createFeaturedDots() {
+            const dotsContainer = document.getElementById('featuredDots');
+            for (let i = 0; i < totalFeatured; i++) {
+                const dot = document.createElement('span');
+                dot.className = 'dot';
+                if (i === 0) dot.classList.add('active');
+                dot.onclick = () => goToFeatured(i);
+                dotsContainer.appendChild(dot);
+            }
+        }
+
+        function updateFeaturedDots() {
+            const dots = document.querySelectorAll('#featuredDots .dot');
+            dots.forEach((dot, index) => {
+                dot.classList.toggle('active', index === currentFeatured);
+            });
+        }
+
+        function moveFeatured(direction) {
+            currentFeatured += direction;
+            if (currentFeatured < 0) currentFeatured = totalFeatured - 1;
+            if (currentFeatured >= totalFeatured) currentFeatured = 0;
+            updateFeaturedSlider();
+        }
+
+        function goToFeatured(index) {
+            currentFeatured = index;
+            updateFeaturedSlider();
+        }
+
+        function updateFeaturedSlider() {
+            const offset = -currentFeatured * 100;
+            featuredTrack.style.transform = `translateX(${offset}%)`;
+            updateFeaturedDots();
+        }
+
+        createFeaturedDots();
+
+        // Product Filter
+        function filterProducts(category) {
+            const buttons = document.querySelectorAll('.filter-btn');
+            const products = document.querySelectorAll('.product-card');
+
+            buttons.forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+
+            products.forEach(product => {
+                if (category === 'all' || product.dataset.category === category) {
+                    product.style.display = 'block';
+                    setTimeout(() => product.style.opacity = '1', 10);
+                } else {
+                    product.style.opacity = '0';
+                    setTimeout(() => product.style.display = 'none', 300);
+                }
+            });
+        }
+
+        // Newsletter Form
+        document.querySelector('.newsletter-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for subscribing!');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
